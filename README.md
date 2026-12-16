@@ -27,6 +27,8 @@ Standard Phone and Cellular Calling
 - Assisted dialing and regional number formatting settings.
 - Configurable quick responses for incoming calls.
 - Flip-to-silence setting where supported.
+- Call control button accessibility
+- built in database you build with a record and no contacts saved. It simply provides you with a place to note the call and who it was from.
 
 Google Voice and External-Origin Calls (1.4.9)
 
