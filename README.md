@@ -3,7 +3,7 @@ Maclean Phone
 Maclean Phone is an Android cellular dialer, contacts/CRM and SIP/VoIP application developed for home and business use by Maclean Of Duart Enterprises.
 
 | 
-Current version| 1.4.9
+Current version| 1.5.3
 Version code| 20
 Platform| Android 8.0+ (minimum SDK 26)
 Target / compile SDK| 36 / 36
@@ -408,4 +408,4 @@ Android phone application with cellular calling, contacts, CRM and SIP/VoIP inte
 
 Website: https://macleanofduartenterprises.com
 
-Maclean Phone — Version 1.4.9
+Maclean Phone — Version 1.5.3
