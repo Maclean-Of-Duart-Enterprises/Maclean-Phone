@@ -28,7 +28,7 @@ Standard Phone and Cellular Calling
 - Configurable quick responses for incoming calls.
 - Flip-to-silence setting where supported.
 - Call control button accessibility
-- built in database you build with a record and no contacts saved. It simply provides you with a place to note the call and who it was from.
+- built in database you build with a record and no contacts saved. It simply provides you with a place to note the call and who it was from. in database you build with a record and no contacts saved. It simply provides you with a place to note the call and who it was from.
 
 Google Voice and External-Origin Calls (1.4.9)
 
@@ -172,6 +172,8 @@ Blocked Numbers and Call Screening
 - Android-supported call-screening integration.
 - Caller blocking controls.
 - Management of unwanted calls.
+- Built in database you build with a record and no contacts saved. It simply provides you with a place to note the call and who it was from. in database you build with a record and no contacts saved. It simply provides you with a place to note the call and who it was from.
+
 
 Some call-screening functions require Android role assignment or system permissions.
 
