@@ -2,23 +2,429 @@ Maclean Phone
 
 Maclean Phone is an Android cellular dialer, contacts/CRM and SIP/VoIP application developed for home and business use by Maclean Of Duart Enterprises.
 
-| 
-Current version| 1.5.3
-Version code| 20
-Platform| Android 8.0+ (minimum SDK 26)
-Target / compile SDK| 36 / 36
-Application ID| "com.macleanofduartenterprises.phone"
-Source license| GNU Affero General Public License v3 (AGPLv3); see bundled notices for third-party components
-Developer| Maclean Of Duart Enterprises
+Maclean Phone 1.5.4
 
-Features
+Private communications. Personal control. Professional functionality.
 
-Standard Phone and Cellular Calling
+Maclean Phone is an open-source, privacy-focused Android telephone, contact management, CRM and SIP/VoIP application developed by Maclean Of Duart Enterprises Corp. for personal, professional and business communications.
 
-- Android default-dialer integration and system-managed cellular calls.
-- Dial pad with standard dialing and in-call DTMF controls.
-- Incoming, outgoing, active, held and disconnected call states.
-- Answer, decline, hang up, mute, speakerphone and available audio routing controls.
+It combines conventional cellular calling with advanced contact management, local caller intelligence, call recording, visual voicemail, customizable accessibility controls and a bilingual automated business telephone directory without requiring a proprietary cloud account.
+
+Application information| Details
+Application| Maclean Phone
+Version| 1.5.4
+Version code| 25
+Developer| Maclean Of Duart Enterprises Corp.
+License| GNU AGPL v3.0
+Minimum Android| Android 8.0 (API 26)
+Target Android| Android 16 (API 36)
+Package| com.macleanofduartenterprises.phone
+Distribution| Universal APK
+Website| https://macleanofduartenterprises.com
+
+1. Principal features
+
+- Native Android cellular telephone and dialer.
+- SIP/VoIP communications.
+- English and Russian automated business directory (IVR).
+- Integrated contact management and CRM.
+- Local caller identification and spam detection.
+- Manual call recording.
+- Carrier visual voicemail and local voicemail management.
+- Multiple calling accounts and SIM selection.
+- Conference calling and call forwarding.
+- Extensive appearance and accessibility customization.
+- Local-first architecture without advertising or analytics SDKs.
+
+2. Telephone and dialer
+
+Maclean Phone can replace the standard Android telephone application while retaining native Android Telecom integration. It supports incoming and outgoing calls, dialing from contacts, recent calls, favorites and international telephone numbers.
+
+3. Active call controls
+
+The in-call interface provides controls for managing telephone conversations, including mute, hold, speaker, recording, dial pad, additional calls and ending calls. Essential call controls remain accessible while navigating supported in-call pages.
+
+4. Multiple SIM and calling accounts
+
+Configure the preferred outgoing calling account using:
+
+- System-default calling account.
+- Ask before every call.
+- Specific physical SIM card.
+- Supported SIP/VoIP account.
+
+Available accounts depend on the device and installed telephone services.
+
+5. Incoming call identification
+
+Incoming calls can display both the remote caller's identity and the telephone number or account being called. This is particularly useful for users managing personal, business, Google Voice and SIP telephone numbers on one device.
+
+Destination information is displayed when supplied by Android Telecom.
+
+6. Conference and group calling
+
+Add additional participants, merge calls, switch between active and held calls, and manage conference participants where supported by the selected carrier or calling service.
+
+7. Call history
+
+The recent calls interface provides access to incoming, outgoing and missed calls, with filtering for contacts, spam and non-spam calls. Unknown numbers can be added directly to the integrated contact editor.
+
+8. Local caller intelligence
+
+Maclean Phone includes Llama Local Caller Intelligence, which evaluates caller information using locally available contacts, blocked numbers, caller annotations and call history.
+
+Caller information does not need to be uploaded to a remote identification service. This is a local caller-risk system rather than a bundled generative AI model.
+
+9. Caller annotations
+
+Unknown callers can be assigned locally stored identifying information, including names, relationships and businesses, without creating a permanent Android system contact.
+
+These annotations assist with identification during subsequent calls.
+
+10. Spam protection and call blocking
+
+Maclean Phone supports Android's Caller ID & spam role, local blocked-number management and caller-risk evaluation. It does not require a subscription to a commercial caller-identification database.
+
+11. Speed dialing
+
+Assign frequently called telephone numbers to digits 1–9. Enter the configured digit and press Call to dial the associated telephone number.
+
+12. Integrated contact management
+
+The Contacts section provides a comprehensive contact editor supporting:
+
+- First, middle and last names.
+- Nicknames, households and companies.
+- Contact photographs and birthdays.
+- Multiple telephone numbers and email addresses.
+- Mailing addresses, fax numbers and websites.
+- Custom fields, labels and notes.
+- Favorites and custom contact groups.
+
+13. Integrated CRM
+
+The local customer relationship management system extends ordinary contacts with business-specific information, including customer stages, services, representatives, referral sources, notes and next actions.
+
+It is designed for independent contractors, entrepreneurs, small businesses and personal relationship management.
+
+14. Contact storage
+
+Storage| Description
+Maclean Phone| Private application contact database
+Phone contacts| Android system contact provider
+SIM card| Supported writable SIM contact storage
+
+SIM storage capabilities depend on the device. Extended CRM information remains in the local application database.
+
+15. Contact import and export
+
+Maclean Phone supports vCard contact import and export, contact merging, and integration with supported Android contact viewing, editing, creation and selection requests.
+
+Application-only CRM contacts remain separate from externally accessible Android contact-provider records.
+
+16. Favorites and navigation
+
+Frequently used contacts can be marked as favorites. The application supports configurable opening pages, contact searching, sorting and simplified navigation.
+
+17. Manual call recording
+
+Telephone conversations can be recorded manually through the in-call recording controls.
+
+Recording features include:
+
+- Manual start and stop.
+- Microphone-first recording.
+- Speaker-assisted recording of both voices.
+- Recording consent reminder.
+- AAC/M4A audio format.
+- Automatic finalization when a call ends.
+- Direct access to completed recordings.
+
+Recording never starts automatically. Android and device manufacturers may restrict cellular call recording.
+
+18. Recording storage
+
+Select a writable Android storage folder for completed recordings. The selected folder remains configured across application and device restarts.
+
+The default location on Android 10 and newer is:
+
+"Music/Maclean Phone/Call Recordings"
+
+Completed recordings are verified before successful saving is reported.
+
+19. Audio routing
+
+Hold the Speaker control for approximately three seconds to access available audio endpoints.
+
+Supported endpoints may include the telephone earpiece, loudspeaker, Bluetooth devices, wired headphones, USB audio and compatible hearing devices.
+
+20. Carrier visual voicemail
+
+Maclean Phone includes an integrated visual voicemail inbox using Android's voicemail provider.
+
+Where supported, users can view:
+
+- Caller name and telephone number.
+- Message date, time and duration.
+- Read and unread status.
+- Available voicemail audio.
+- Carrier-provided transcription.
+
+Messages can be played directly without dialing the voicemail service when Android exposes the corresponding audio.
+
+21. Voicemail management
+
+Supported voicemail operations include:
+
+- Play and stop voicemail recordings.
+- Return calls directly.
+- Share voicemail recordings.
+- Save audio files to the device.
+- Mark messages as read.
+- Delete voicemail messages.
+
+Carrier synchronization depends on the carrier's visual voicemail implementation. Traditional voicemail dial-in remains available as a fallback.
+
+22. Local voicemail library
+
+The application provides a separate local voicemail library for managing audio recordings associated with caller names and telephone numbers.
+
+Locally imported messages can be played, shared, saved and deleted independently of the carrier's voicemail system.
+
+23. Custom voicemail greetings
+
+Users can select, preview, replace and remove personal greeting audio files for use with the application's SIP/VoIP answering functionality.
+
+Custom greetings are intended for communication transports controlled by Maclean Phone. Cellular carrier voicemail greetings remain subject to carrier capabilities.
+
+24. SIP/VoIP communications
+
+Maclean Phone integrates the open-source Linphone SDK to provide provider-neutral SIP/VoIP functionality.
+
+Supported capabilities include SIP registration, incoming call handling, audio communication, configurable transport protocols, automatic answering and SIP transfers.
+
+Protocol| Support
+SIP over UDP| Yes
+SIP over TCP| Yes
+SIP over TLS| Yes
+SIP REFER| Yes
+DTMF telephone events| Yes
+SIP INFO| Yes
+
+An appropriate SIP service or server account is required. TLS signaling alone does not guarantee end-to-end encrypted voice communication.
+
+25. Automated business telephone directory
+
+The integrated Interactive Voice Response (IVR) system allows a smartphone to function as a configurable business telephone answering directory.
+
+The system supports automatic answering, greeting playback, language selection, department selection and routing to configured destinations.
+
+- Press 1 for English.
+- Press 2 for Russian.
+- Select the appropriate department or directory entry.
+- Transfer to the configured SIP destination or execute the assigned menu action.
+
+26. IVR customization
+
+The business directory supports:
+
+- Configurable answering delays.
+- English and Russian prompts.
+- Directory entries for digits 0–9 and #.
+- Configurable SIP destinations.
+- Repeat-menu actions.
+- Timeouts and retries.
+- Fallback actions.
+- Integrated menu simulation.
+
+27. Call forwarding
+
+Configure supported carrier forwarding conditions, including all incoming calls, busy lines, unanswered calls and unavailable lines.
+
+SIP forwarding can route calls to supported telephone numbers or SIP destinations. Carrier forwarding codes and provider transfer permissions determine availability.
+
+28. Google Voice compatibility
+
+Maclean Phone does not take ownership of Android's outgoing call-redirection role, allowing Google Voice to retain that role where supported.
+
+Google Voice is optional and is not required for Maclean Phone's ordinary cellular or SIP functionality.
+
+29. Appearance customization
+
+Maclean Phone provides extensive visual customization, including:
+
+- Light, dark and system themes.
+- Custom accent, background and text colors.
+- Personal background photographs.
+- Adjustable application-panel transparency.
+- Adjustable text-background transparency.
+- Custom text-highlight corner shapes.
+- Maclean Of Duart ancient dress tartan default background.
+
+30. Accessibility
+
+Accessibility features include TalkBack semantics, additional text scaling, larger controls, high-contrast options, visual incoming-call alerts, caller announcements, simplified mode and preferred hearing-device routing.
+
+The application also provides access to Android's protected power-button-ends-call setting.
+
+31. Ringtones and notifications
+
+Configure incoming-call ringtones, vibration, missed-call sounds, missed-call vibration, caller announcements, flip-to-silence, swipe-to-answer and editable quick responses.
+
+Android notification settings remain accessible from within the application.
+
+32. Privacy and security
+
+Maclean Phone follows a local-first architecture designed to minimize unnecessary external data collection.
+
+Privacy feature| Implementation
+Advertising SDKs| None declared
+Analytics SDKs| None declared
+Telemetry SDKs| None declared
+Firebase| Not declared
+Google Play Services| Not required by declared dependencies
+Caller intelligence| Local processing
+CRM database| Local storage
+SIP password protection| Android Keystore AES/GCM
+Proprietary cloud account| Not required
+Internet access| Required for SIP/VoIP
+
+Android backup is enabled subject to the application's backup exclusion rules. SIP secrets are specifically protected.
+
+33. Installation and setup
+
+1. Install the universal APK.
+2. Open Maclean Phone.
+3. Select the default-phone or SIP-only operating mode.
+4. Grant the permissions required for the desired features.
+5. Configure contacts, calling accounts and voicemail.
+6. Optionally configure caller identification and spam protection.
+7. Configure the SIP provider and business directory if required.
+8. Customize appearance, accessibility and recording preferences.
+
+For continuous SIP registration, Android battery restrictions may need to be adjusted.
+
+34. Technical specifications
+
+Component| Specification
+Programming language| Kotlin 2.3.10
+User interface| Jetpack Compose / Material 3
+Java compatibility| Java 17
+Compile SDK| 36
+Android Gradle Plugin| 9.1.0
+Gradle| 9.4.0
+SIP engine| Linphone SDK 5.4.124
+Dependency injection| Hilt
+Contact database| SQLite
+
+The universal APK supports the following architectures:
+
+- arm64-v8a
+- armeabi-v7a
+- x86_64
+- x86
+
+35. Building from source
+
+Build requirements:
+
+- JDK 17.
+- Android SDK Platform 36.
+- Compatible Android Build Tools.
+- Gradle 9.4.0 or the included Gradle wrapper.
+
+Build with testing and lint verification:
+
+"./gradlew testDebugUnitTest lintRelease assembleRelease"
+
+Build the release APK:
+
+"./gradlew assembleRelease"
+
+The release APK is normally generated under:
+
+"app/build/outputs/apk/release/"
+
+36. Release signing
+
+Private release-signing keys and credentials are excluded from the public source archive.
+
+Release signing is configured using external environment variables:
+
+- MACLEAN_RELEASE_STORE_FILE
+- MACLEAN_RELEASE_STORE_PASSWORD
+- MACLEAN_RELEASE_KEY_ALIAS
+- MACLEAN_RELEASE_KEY_PASSWORD
+
+Without these variables, Gradle produces an unsigned release APK.
+
+To maintain update compatibility with an existing installation, use the original release-signing certificate.
+
+37. Licensing and acknowledgments
+
+Maclean Phone is distributed under the GNU Affero General Public License version 3.
+
+Third-party components retain their respective licenses.
+
+Component| License
+Maclean Phone| AGPL v3
+Original Amadz dialer| Apache 2.0
+Linphone SDK| GPL v3
+
+Relevant license documents are included in the source archive:
+
+- LICENSE-AGPL-3.0.txt
+- LICENSE.txt
+- COPYING.GPL-3.0
+- THIRD_PARTY_NOTICES.md
+
+Original project: https://github.com/msusman1/Amadz
+
+SIP engine: https://gitlab.linphone.org/BC/public/linphone-sdk
+
+38. What's new in version 1.5.4
+
+- Improved persistent call-management controls.
+- Improved access to mute, hold, speaker and other in-call functions.
+- Refined audio-output selection and routing.
+- Improved carrier visual voicemail integration.
+- Updated local voicemail management.
+- Configurable SIP greeting audio.
+- Continued support for integrated contacts and CRM.
+- Universal architecture support.
+- Continued privacy-focused development.
+
+The release maintains the existing application package identifier and advances the version code to 25.
+
+39. SHA-256 verification
+
+Maclean-Phone-1.5.4-universal.apk
+
+"93b7a9791a3282fd464b4333581af31ad520800d103d57919473008e01f0c043"
+
+Maclean-Phone-1.5.4-Source.zip
+
+"61590f8e58066c6dc0f2393cab11bf87377281c1365f3cf386f29bfffddb7cd0"
+
+Verify the files on Ubuntu or Linux using:
+
+"sha256sum Maclean-Phone-1.5.4-universal.apk"
+
+"sha256sum Maclean-Phone-1.5.4-Source.zip"
+
+40. Development philosophy
+
+Maclean Phone is developed to provide greater personal control over telephone communications, reduce reliance on proprietary services, protect user privacy and provide practical communications tools for individuals, families and businesses.
+
+Private communications. Personal control. Professional functionality.
+
+Developed by Maclean Of Duart Enterprises Corp.
+
+Copyright © 2026 Maclean Of Duart Enterprises Corp.
+
+https://macleanofduartenterprises.com
+
+Distributed under the GNU Affero General Public License v3.0.
 - Multiple SIM / Android calling-account support, including system default, ask-each-time and a specific enabled account.
 - Calling-account identity and available number/provider information where Android exposes it.
 - Calling-from and called-line information kept distinct from the remote caller's number.
